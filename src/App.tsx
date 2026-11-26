@@ -19,6 +19,17 @@ const Possible = lazy(() => import("./components/Possible"));
 
 function Portfolio() {
   const { language } = useLanguage();
+
+  // La portada real ya está pintada: se desvanece la copia estática de index.html (#boot).
+  useEffect(() => {
+    const boot = document.getElementById("boot");
+    if (!boot) return;
+    const frame = requestAnimationFrame(() => {
+      boot.classList.add("boot-done");
+      window.setTimeout(() => boot.remove(), 400);
+    });
+    return () => cancelAnimationFrame(frame);
+  }, []);
   useEffect(() => {
     // En pantallas táctiles, el desplazamiento nativo responde directamente al dedo.
     if (window.matchMedia("(pointer: coarse)").matches) return;
