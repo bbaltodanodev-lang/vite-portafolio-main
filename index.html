@@ -2,7 +2,12 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="/src/index.css" />
     <meta name="theme-color" content="#000000" />
@@ -14,7 +19,7 @@
     <title>Bernal Baltodano | Systems Engineer y Desarrollador Full Stack</title>
     <meta
       name="description"
-      content="Bernal Baltodano, Systems Engineer y desarrollador Full Stack en Costa Rica. Fundador de Possible Studio y creador de Possible Voice: apps web, móviles y bases de datos."
+      content="Bernal Baltodano, Systems Engineer y desarrollador Full Stack en Costa Rica. Fundador de Possible Studio y creador de Possible Voice, la app de voz gratis para gamers."
     />
     <meta name="author" content="Bernal Baltodano" />
     <meta name="google-site-verification" content="MNZZk3ehjQaq7t6UjNCt4FvMlTRUcXLvl_TLM1U6jiU" />
@@ -25,7 +30,7 @@
     <meta property="og:title" content="Bernal Baltodano | Systems Engineer y Desarrollador Full Stack" />
     <meta
       property="og:description"
-      content="Bernal Baltodano, Systems Engineer y desarrollador Full Stack en Costa Rica. Fundador de Possible Studio y creador de Possible Voice: apps web, móviles y bases de datos."
+      content="Bernal Baltodano, Systems Engineer y desarrollador Full Stack en Costa Rica. Fundador de Possible Studio y creador de Possible Voice, la app de voz gratis para gamers."
     />
     <meta property="og:image" content="https://bbaltodano-portafolio.vercel.app/og-image.png?v=5" />
     <meta property="og:image:secure_url" content="https://bbaltodano-portafolio.vercel.app/og-image.png?v=5" />
@@ -40,7 +45,7 @@
     <meta name="twitter:title" content="Bernal Baltodano | Systems Engineer y Desarrollador Full Stack" />
     <meta
       name="twitter:description"
-      content="Bernal Baltodano, Systems Engineer y desarrollador Full Stack en Costa Rica. Fundador de Possible Studio y creador de Possible Voice: apps web, móviles y bases de datos."
+      content="Bernal Baltodano, Systems Engineer y desarrollador Full Stack en Costa Rica. Fundador de Possible Studio y creador de Possible Voice, la app de voz gratis para gamers."
     />
     <meta name="twitter:image" content="https://bbaltodano-portafolio.vercel.app/og-image.png?v=5" />
     <meta name="twitter:image:alt" content="Portada del portafolio de Bernal Baltodano: Ingeniero en Sistemas, Desarrollador Full Stack y Freelancer" />
@@ -54,17 +59,50 @@
             "name": "Bernal Baltodano",
             "alternateName": "Bernal Baltodano Leiva",
             "jobTitle": "Systems Engineer y Desarrollador Full Stack",
-            "description": "Systems Engineer y desarrollador Full Stack en Costa Rica, creador de Possible Voice.",
+            "description": "Systems Engineer y desarrollador Full Stack en Costa Rica, fundador de Possible Studio y creador de Possible Voice.",
             "email": "mailto:bbaltodano.dev@gmail.com",
-            "address": { "@type": "PostalAddress", "addressLocality": "Santa Cruz", "addressRegion": "Guanacaste", "addressCountry": "CR" },
-            "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Nacional de Costa Rica" },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Santa Cruz",
+              "addressRegion": "Guanacaste",
+              "addressCountry": "CR"
+            },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "Universidad Nacional de Costa Rica"
+            },
             "url": "https://bbaltodano-portafolio.vercel.app/",
-            "affiliation": { "@type": "Organization", "name": "Possible Studio", "alternateName": ["Possible Studio CR", "possible.cr"], "url": "https://possible-cr.vercel.app" },
+            "mainEntityOfPage": {
+              "@id": "https://bbaltodano-portafolio.vercel.app/"
+            },
+            "worksFor": {
+              "@id": "https://possible-studio.vercel.app/#organization"
+            },
+            "affiliation": [
+              {
+                "@id": "https://possible-studio.vercel.app/#organization"
+              },
+              {
+                "@id": "https://possible-cr.vercel.app/#organization"
+              }
+            ],
             "sameAs": [
               "https://github.com/bbaltodanodev-lang",
               "https://www.linkedin.com/in/bernal-baltodano"
             ],
-            "knowsAbout": ["Desarrollo Full Stack", "Aplicaciones móviles", "Bases de datos", "React", "Next.js", "TypeScript", "Node.js", "PostgreSQL", "Flutter", "Supabase", "Docker"],
+            "knowsAbout": [
+              "Desarrollo Full Stack",
+              "Aplicaciones móviles",
+              "Bases de datos",
+              "React",
+              "Next.js",
+              "TypeScript",
+              "Node.js",
+              "PostgreSQL",
+              "Flutter",
+              "Supabase",
+              "Docker"
+            ],
             "image": {
               "@type": "ImageObject",
               "url": "https://bbaltodano-portafolio.vercel.app/og-image.png",
@@ -73,24 +111,91 @@
             }
           },
           {
+            "@type": "Organization",
+            "@id": "https://possible-studio.vercel.app/#organization",
+            "name": "Possible Studio",
+            "url": "https://possible-studio.vercel.app/",
+            "description": "Estudio de software de Costa Rica: páginas web, sistemas a la medida y aplicaciones móviles.",
+            "founder": {
+              "@id": "https://bbaltodano-portafolio.vercel.app/#bernal-baltodano"
+            },
+            "parentOrganization": {
+              "@id": "https://possible-cr.vercel.app/#organization"
+            }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://possible-cr.vercel.app/#organization",
+            "name": "Possible",
+            "alternateName": "Possible CR",
+            "url": "https://possible-cr.vercel.app/",
+            "description": "Ecosistema de software creado en Costa Rica: Possible Studio, Possible Voice y más.",
+            "founder": {
+              "@id": "https://bbaltodano-portafolio.vercel.app/#bernal-baltodano"
+            },
+            "subOrganization": {
+              "@id": "https://possible-studio.vercel.app/#organization"
+            }
+          },
+          {
+            "@type": "MobileApplication",
+            "@id": "https://possiblevoice-app.vercel.app/#app",
+            "name": "Possible Voice",
+            "url": "https://possiblevoice-app.vercel.app/",
+            "description": "App de salas de voz gratis para gamers: habla con tus amigos mientras juegas.",
+            "applicationCategory": "CommunicationApplication",
+            "creator": {
+              "@id": "https://bbaltodano-portafolio.vercel.app/#bernal-baltodano"
+            },
+            "publisher": {
+              "@id": "https://possible-studio.vercel.app/#organization"
+            }
+          },
+          {
             "@type": "WebSite",
             "@id": "https://bbaltodano-portafolio.vercel.app/#website",
             "name": "Bernal Baltodano",
             "url": "https://bbaltodano-portafolio.vercel.app/",
             "inLanguage": "es-CR",
-            "creator": { "@id": "https://bbaltodano-portafolio.vercel.app/#bernal-baltodano" }
+            "creator": {
+              "@id": "https://bbaltodano-portafolio.vercel.app/#bernal-baltodano"
+            },
+            "publisher": {
+              "@id": "https://bbaltodano-portafolio.vercel.app/#bernal-baltodano"
+            }
           },
           {
             "@type": "ProfilePage",
             "@id": "https://bbaltodano-portafolio.vercel.app/",
             "url": "https://bbaltodano-portafolio.vercel.app/",
             "name": "Bernal Baltodano | Systems Engineer y Desarrollador Full Stack",
-            "description": "Bernal Baltodano, Systems Engineer y desarrollador Full Stack en Costa Rica. Fundador de Possible Studio y creador de Possible Voice: apps web, móviles y bases de datos.",
+            "description": "Bernal Baltodano, Systems Engineer y desarrollador Full Stack en Costa Rica. Fundador de Possible Studio y creador de Possible Voice, la app de voz gratis para gamers.",
             "inLanguage": "es-CR",
-            "isPartOf": { "@id": "https://bbaltodano-portafolio.vercel.app/#website" },
-            "about": { "@id": "https://bbaltodano-portafolio.vercel.app/#bernal-baltodano" },
-            "mainEntity": { "@id": "https://bbaltodano-portafolio.vercel.app/#bernal-baltodano" },
-            "primaryImageOfPage": "https://bbaltodano-portafolio.vercel.app/og-image.png"
+            "dateModified": "2026-11-30",
+            "isPartOf": {
+              "@id": "https://bbaltodano-portafolio.vercel.app/#website"
+            },
+            "about": {
+              "@id": "https://bbaltodano-portafolio.vercel.app/#bernal-baltodano"
+            },
+            "mainEntity": {
+              "@id": "https://bbaltodano-portafolio.vercel.app/#bernal-baltodano"
+            },
+            "mentions": [
+              {
+                "@id": "https://possible-studio.vercel.app/#organization"
+              },
+              {
+                "@id": "https://possible-cr.vercel.app/#organization"
+              },
+              {
+                "@id": "https://possiblevoice-app.vercel.app/#app"
+              }
+            ],
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://bbaltodano-portafolio.vercel.app/og-image.png"
+            }
           }
         ]
       }
@@ -146,13 +251,13 @@
     </div>
     <div id="root">
       <div class="seo">
-        <p>Ingeniero en Sistemas y desarrollador Full Stack en Santa Cruz, Guanacaste, Costa Rica. Desarrollo aplicaciones web y móviles, sistemas administrativos y bases de datos con React, Next.js, TypeScript, Node.js, PostgreSQL y Flutter. Fundador de <a href="https://possible-cr.vercel.app/">Possible Studio</a> y creador de <a href="https://possiblevoice-app.vercel.app/">Possible Voice</a>.</p>
+        <p>Ingeniero en Sistemas y desarrollador Full Stack en Santa Cruz, Guanacaste, Costa Rica. Desarrollo aplicaciones web y móviles, sistemas administrativos y bases de datos con React, Next.js, TypeScript, Node.js, PostgreSQL y Flutter. Fundador de <a href="https://possible-studio.vercel.app/">Possible Studio</a>, parte del ecosistema <a href="https://possible-cr.vercel.app/">Possible CR</a>, y creador de <a href="https://possiblevoice-app.vercel.app/">Possible Voice</a>.</p>
         <section>
           <h2>Experiencia</h2>
           <p><strong>CCDRS Santa Cruz (2024–2026):</strong> digitalización de procesos institucionales, desarrollo de sistemas administrativos, análisis de requerimientos y diseño de bases de datos desde cero.</p>
           <p><strong>Desarrollador independiente:</strong> más de 30 proyectos entre sitios web, aplicaciones web y móviles, plataformas administrativas y soluciones a la medida para negocios.</p>
           <p><strong>Possible Studio:</strong> mi estudio de software en Costa Rica: páginas web, sistemas a la medida y aplicaciones móviles.</p>
-          <p><strong>Possible Voice:</strong> aplicación de comunicación por voz para gamers, con salas de voz, control de audio y música compartida.</p>
+          <p><strong>Possible Voice:</strong> app de chat de voz gratis para gamers: salas de voz para hablar con tus amigos mientras juegan, control de audio y música compartida.</p>
           <h2>Tecnologías</h2>
           <p>React, Next.js, Vite, TypeScript, JavaScript, Tailwind CSS, Node.js, NestJS, Express, Python, Flutter, Dart, PostgreSQL, Supabase, Prisma, Firebase, Docker, Vercel y Oracle Cloud.</p>
           <h2>Formación</h2>
