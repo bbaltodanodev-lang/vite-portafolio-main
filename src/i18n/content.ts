@@ -34,6 +34,7 @@ export const content = {
     possibleFeatures: ["Páginas y sistemas web", "Apps móviles", "Soporte cercano"],
     possibleVisit: "Ir a ver",
     possibleAppLabel: "Nuestra app:",
+    possibleEcosystemLabel: "Todo el ecosistema:",
   },
   en: {
     heroSubtitle: "Systems Engineer, Full Stack Developer & Freelancer",
@@ -70,5 +71,6 @@ export const content = {
     possibleFeatures: ["Websites & web systems", "Mobile apps", "Personal support"],
     possibleVisit: "Visit site",
     possibleAppLabel: "Our app:",
+    possibleEcosystemLabel: "The whole ecosystem:",
   },
 } as const;

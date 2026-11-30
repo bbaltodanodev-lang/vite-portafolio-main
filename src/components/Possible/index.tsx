@@ -2,16 +2,17 @@ import { motion } from "framer-motion";
 import { useLanguage } from "../../i18n/LanguageContext";
 import { content } from "../../i18n/content";
 
-const POSSIBLE_URL = "https://possible-cr.vercel.app";
+const POSSIBLE_STUDIO_URL = "https://possible-studio.vercel.app/";
+const POSSIBLE_CR_URL = "https://possible-cr.vercel.app/";
 const POSSIBLE_VOICE_URL = "https://possiblevoice-app.vercel.app/";
 
 const Possible = () => {
   const { language } = useLanguage();
   const t = content[language];
   return (
-    <section className="container pb-24 pt-24" aria-labelledby="possible-title">
+    <section id="possible" className="container pb-24 pt-24" aria-labelledby="possible-title">
       <motion.a
-        href={POSSIBLE_URL}
+        href={POSSIBLE_STUDIO_URL}
         target="_blank"
         rel="noreferrer"
         className="group relative mx-auto block max-w-6xl overflow-hidden rounded-3xl border border-violet-300/25 bg-[radial-gradient(circle_at_12%_20%,rgba(103,211,234,.12),transparent_25%),radial-gradient(circle_at_88%_80%,rgba(168,85,247,.14),transparent_30%),#020207] p-[1px] shadow-[0_0_50px_rgba(103,211,234,.08)] transition-all duration-500 hover:-translate-y-1 hover:border-violet-300/70 hover:shadow-[0_0_65px_rgba(139,92,246,.24)]"
@@ -50,6 +51,11 @@ const Possible = () => {
         {t.possibleAppLabel}{" "}
         <a href={POSSIBLE_VOICE_URL} target="_blank" rel="noreferrer" className="font-semibold text-cyan-200 transition-colors hover:text-white">
           Possible Voice <span aria-hidden="true">↗</span>
+        </a>
+        <span aria-hidden="true" className="mx-2 text-gray-600">·</span>
+        {t.possibleEcosystemLabel}{" "}
+        <a href={POSSIBLE_CR_URL} target="_blank" rel="noreferrer" className="font-semibold text-cyan-200 transition-colors hover:text-white">
+          Possible CR <span aria-hidden="true">↗</span>
         </a>
       </p>
     </section>
