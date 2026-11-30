@@ -4,13 +4,13 @@ import type { Language } from "../../i18n/LanguageContext";
 const seoCopy = {
   es: {
     title: "Bernal Baltodano | Systems Engineer y Desarrollador Full Stack",
-    description: "Bernal Baltodano, Systems Engineer y desarrollador Full Stack en Costa Rica. Fundador de Possible Studio y creador de Possible Voice, la app de voz gratis para gamers.",
+    description: "Bernal Baltodano, Systems Engineer y Full Stack Developer en Costa Rica. Fundador de Possible Studio y creador de Possible Voice: chat de voz gratis para gamers.",
     imageAlt: "Portada del portafolio de Bernal Baltodano: Ingeniero en Sistemas, Desarrollador Full Stack y Freelancer",
     locale: "es_CR",
   },
   en: {
     title: "Bernal Baltodano | Systems Engineer & Full Stack Developer",
-    description: "Bernal Baltodano is a Systems Engineer and Full Stack Developer in Costa Rica, founder of Possible Studio and creator of Possible Voice, the free voice chat app for gamers.",
+    description: "Bernal Baltodano, Systems Engineer and Full Stack Developer in Costa Rica. Founder of Possible Studio and creator of Possible Voice, free voice chat for gamers.",
     imageAlt: "Home page of Bernal Baltodano's portfolio: Systems Engineer, Full Stack Developer & Freelancer",
     locale: "en_US",
   },

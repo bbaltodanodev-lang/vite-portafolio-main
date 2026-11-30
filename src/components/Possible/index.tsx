@@ -4,7 +4,7 @@ import { content } from "../../i18n/content";
 
 const POSSIBLE_STUDIO_URL = "https://possible-studio.vercel.app/";
 const POSSIBLE_CR_URL = "https://possible-cr.vercel.app/";
-const POSSIBLE_VOICE_URL = "https://possiblevoice-app.vercel.app/";
+const POSSIBLE_VOICE_URL = "https://possiblevoice-app.vercel.app/es";
 
 const Possible = () => {
   const { language } = useLanguage();
