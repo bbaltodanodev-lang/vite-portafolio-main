@@ -3,7 +3,7 @@ import { LanguageContext, type Language } from "./LanguageContext";
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [language, setLanguage] = useState<Language>(() => {
-    try { return window.localStorage.getItem("portfolio-language") === "en" ? "en" : "es"; }
+    try { return "es"; }
     catch { return "es"; }
   });
 

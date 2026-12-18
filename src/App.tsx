@@ -5,7 +5,6 @@ import Lenis from "lenis";
 import { Banner } from "./components/Banner";
 import Analytics from "./components/Analytics";
 import Seo from "./components/Seo";
-import LanguageSwitcher from "./components/LanguageSwitcher";
 import { useLanguage } from "./i18n/LanguageContext";
 import { LanguageProvider } from "./i18n/LanguageProvider";
 
@@ -61,7 +60,6 @@ function Portfolio() {
 
   return (
     <main>
-      <LanguageSwitcher />
       <Analytics />
       <Seo language={language} />
       {/* Sección hero — carga inmediata para LCP */}
