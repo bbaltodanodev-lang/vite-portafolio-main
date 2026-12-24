@@ -2,9 +2,7 @@ import { motion } from "framer-motion";
 import { useLanguage } from "../../i18n/LanguageContext";
 import { content } from "../../i18n/content";
 
-const POSSIBLE_STUDIO_URL = "https://possible-studio.vercel.app/";
 const POSSIBLE_CR_URL = "https://possible-cr.vercel.app/";
-const POSSIBLE_VOICE_URL = "https://possiblevoice-app.vercel.app/es";
 
 const Possible = () => {
   const { language } = useLanguage();
@@ -12,7 +10,7 @@ const Possible = () => {
   return (
     <section id="possible" className="container pb-24 pt-24" aria-labelledby="possible-title">
       <motion.a
-        href={POSSIBLE_STUDIO_URL}
+        href={POSSIBLE_CR_URL}
         target="_blank"
         rel="noreferrer"
         className="group relative mx-auto block max-w-6xl overflow-hidden rounded-3xl border border-violet-300/25 bg-[radial-gradient(circle_at_12%_20%,rgba(103,211,234,.12),transparent_25%),radial-gradient(circle_at_88%_80%,rgba(168,85,247,.14),transparent_30%),#020207] p-[1px] shadow-[0_0_50px_rgba(103,211,234,.08)] transition-all duration-500 hover:-translate-y-1 hover:border-violet-300/70 hover:shadow-[0_0_65px_rgba(139,92,246,.24)]"
@@ -27,7 +25,7 @@ const Possible = () => {
             <div className="flex h-28 w-full max-w-72 items-center justify-center rounded-2xl border border-white/10 bg-black/30 p-3 shadow-[0_0_35px_rgba(168,85,247,.18)] transition-transform duration-500 group-hover:scale-105 group-hover:rotate-[-3deg] sm:h-36 sm:max-w-80">
               <img
                 src="/possible-logo.png"
-                alt="Logo de Possible Studio"
+                alt="Logo de Possible CR"
                 className="h-full w-full object-contain"
               />
             </div>
@@ -35,7 +33,7 @@ const Possible = () => {
 
           <div className="flex-1 text-center lg:text-left">
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.28em] text-cyan-300/80">{t.possibleEyebrow}</p>
-            <h2 id="possible-title" className="bg-gradient-to-r from-cyan-200 via-white to-purple-300 bg-clip-text text-3xl font-bold text-transparent sm:text-5xl">Possible Studio</h2>
+            <h2 id="possible-title" className="bg-gradient-to-r from-cyan-200 via-white to-purple-300 bg-clip-text text-3xl font-bold text-transparent sm:text-5xl">Possible CR</h2>
             <p className="mt-4 max-w-2xl text-sm leading-7 text-gray-300 sm:text-base">{t.possibleDescription}</p>
             <div className="mt-5 grid max-h-0 grid-cols-1 gap-2 overflow-hidden text-xs text-gray-400 opacity-0 transition-all duration-500 group-hover:max-h-24 group-hover:opacity-100 sm:grid-cols-3">
               {t.possibleFeatures.map((feature) => <span key={feature} className="rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2">{feature}</span>)}
@@ -47,17 +45,6 @@ const Possible = () => {
           </span>
         </div>
       </motion.a>
-      <p className="mt-6 text-center text-sm text-gray-400">
-        {t.possibleAppLabel}{" "}
-        <a href={POSSIBLE_VOICE_URL} target="_blank" rel="noreferrer" className="font-semibold text-cyan-200 transition-colors hover:text-white">
-          Possible Voice <span aria-hidden="true">↗</span>
-        </a>
-        <span aria-hidden="true" className="mx-2 text-gray-600">·</span>
-        {t.possibleEcosystemLabel}{" "}
-        <a href={POSSIBLE_CR_URL} target="_blank" rel="noreferrer" className="font-semibold text-cyan-200 transition-colors hover:text-white">
-          Possible CR <span aria-hidden="true">↗</span>
-        </a>
-      </p>
     </section>
   );
 };
