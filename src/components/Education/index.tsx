@@ -61,7 +61,7 @@ const Education = () => {
                 </p>
                 <div className="mt-6 grid gap-3 border-t border-white/10 pt-5 sm:grid-cols-3">
                   <p className="text-sm text-gray-300"><strong className="text-white">{t.spanish}</strong><br />{t.native}</p>
-                  <p className="text-sm text-gray-300"><strong className="text-white">{t.english}</strong><br />B2</p>
+                  <p className="text-sm text-gray-300"><strong className="text-white">{t.english}</strong><br />C1</p>
                   <p className="text-sm text-gray-300"><strong className="text-white">{t.portuguese}</strong><br />C2</p>
                 </div>
               </div>
