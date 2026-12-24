@@ -124,7 +124,7 @@ export const TechCube: React.FC<TechCubeProps> = ({
       console.error("Failed to configure WebGL renderer:", error);
       handleResize?.();
       renderer.dispose();
-      setWebglError("Error al configurar el renderizador WebGL");
+      setWebglError("Could not configure the WebGL renderer");
       return;
     }
 
@@ -346,7 +346,7 @@ export const TechCube: React.FC<TechCubeProps> = ({
     canvasElement.style.touchAction = "pan-y";
     canvasElement.style.cursor = "grab";
     canvasElement.tabIndex = 0;
-    canvasElement.setAttribute("aria-label", "Cubo de tecnologías. Arrastra con el mouse o un dedo para girar; también puedes usar las flechas.");
+    canvasElement.setAttribute("aria-label", "Technology cube. Drag with a mouse or finger to rotate, or use the arrow keys.");
     const velocity = { x: 0, y: 0 }; // Radianes por segundo, independiente de FPS.
     let activePointer: number | null = null;
     let previous = { x: 0, y: 0, time: 0 };

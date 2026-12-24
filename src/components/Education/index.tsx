@@ -48,7 +48,7 @@ const Education = () => {
                     <span className="inline-block px-3 py-1 bg-yellow-500/20 text-yellow-300 text-xs font-semibold rounded-full border border-yellow-500/30 mb-2">
                       {t.inProgress}
                     </span>
-                    <h4 className="text-xl font-bold text-white">{t.degree} — UNA</h4>
+                    <h4 className="text-xl font-bold text-white">{t.degree} — UACA</h4>
                     <p className="text-blue-300 font-medium">{t.degree}</p>
                   </div>
                   <div className="text-gray-400 text-sm font-medium whitespace-nowrap bg-gray-800/50 px-3 py-1 rounded-full border border-gray-700/50">

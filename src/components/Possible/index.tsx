@@ -25,7 +25,7 @@ const Possible = () => {
             <div className="flex h-28 w-full max-w-72 items-center justify-center rounded-2xl border border-white/10 bg-black/30 p-3 shadow-[0_0_35px_rgba(168,85,247,.18)] transition-transform duration-500 group-hover:scale-105 group-hover:rotate-[-3deg] sm:h-36 sm:max-w-80">
               <img
                 src="/possible-logo.png"
-                alt="Logo de Possible CR"
+                alt={t.possibleLogoAlt}
                 className="h-full w-full object-contain"
               />
             </div>

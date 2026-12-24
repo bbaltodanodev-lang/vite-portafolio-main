@@ -106,7 +106,7 @@ export const projects: Project[] = [
   },
   {
     id: "bernal-portfolio",
-    name: "Portafolio de Bernal Baltodano",
+    name: "Bernal Baltodano Portfolio",
     url: "https://bbaltodano-portafolio.vercel.app/",
     image: "/projects/bernal-portfolio.png",
     category: { es: "Fundador y propietario de Possible", en: "Founder and owner of Possible" },

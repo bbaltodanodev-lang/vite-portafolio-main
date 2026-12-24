@@ -1,4 +1,4 @@
-# robots.txt para portafolio de Bernal Baltodano
+# robots.txt for Bernal Baltodano's portfolio
 # https://bbaltodano-portafolio.vercel.app
 
 User-agent: *

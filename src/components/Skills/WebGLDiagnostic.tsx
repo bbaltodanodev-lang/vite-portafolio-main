@@ -16,7 +16,7 @@ export const WebGLDiagnostic: React.FC = () => {
         whileTap={{ scale: 0.98 }}
       >
         <FaInfoCircle />
-        <span>Información técnica</span>
+        <span>Technical details</span>
         {isExpanded ? <FaChevronUp /> : <FaChevronDown />}
       </motion.button>
 
@@ -34,7 +34,7 @@ export const WebGLDiagnostic: React.FC = () => {
               <span
                 className={webglInfo.webgl ? "text-green-400" : "text-red-400"}
               >
-                {webglInfo.webgl ? "✓ Disponible" : "✗ No disponible"}
+                {webglInfo.webgl ? "✓ Available" : "✗ Not available"}
               </span>
 
               <span className="text-gray-400">WebGL 2.0:</span>
@@ -43,7 +43,7 @@ export const WebGLDiagnostic: React.FC = () => {
                   webglInfo.webgl2 ? "text-green-400" : "text-yellow-400"
                 }
               >
-                {webglInfo.webgl2 ? "✓ Disponible" : "○ No disponible"}
+                {webglInfo.webgl2 ? "✓ Available" : "○ Not available"}
               </span>
             </div>
 
@@ -69,11 +69,11 @@ export const WebGLDiagnostic: React.FC = () => {
             )}
 
             <div className="pt-2 border-t border-gray-700/50 text-gray-500">
-              Para habilitar WebGL, intenta:
+              To enable WebGL, try the following:
               <ul className="list-disc list-inside mt-1 space-y-1">
-                <li>Actualizar tu navegador</li>
-                <li>Habilitar aceleración de hardware</li>
-                <li>Reiniciar el navegador</li>
+                <li>Update your browser</li>
+                <li>Turn on hardware acceleration</li>
+                <li>Restart your browser</li>
               </ul>
             </div>
           </motion.div>

@@ -2,10 +2,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { LanguageContext, type Language } from "./LanguageContext";
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguage] = useState<Language>(() => {
-    try { return "es"; }
-    catch { return "es"; }
-  });
+  const [language, setLanguage] = useState<Language>("en");
 
   useEffect(() => {
     document.documentElement.lang = language;

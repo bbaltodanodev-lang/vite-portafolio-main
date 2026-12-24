@@ -1,8 +1,8 @@
 {
-  "name": "Bernal Baltodano · Portafolio",
+  "name": "Bernal Baltodano · Portfolio",
   "short_name": "Bernal Baltodano",
-  "description": "Portafolio de Bernal Baltodano, Ingeniero en Sistemas y desarrollador Full Stack en Costa Rica, fundador de Possible Studio y creador de Possible Voice.",
-  "lang": "es-CR",
+  "description": "Portfolio of Bernal Baltodano, Systems Engineer and Full Stack Developer in Costa Rica, founder of Possible Studio and creator of Possible Voice.",
+  "lang": "en",
   "start_url": "/",
   "scope": "/",
   "display": "browser",

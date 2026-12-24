@@ -15,7 +15,7 @@ export interface Course {
 
 export const academicFormations: AcademicFormation[] = [
   {
-    institution: "Universidad Nacional (UNA)",
+    institution: "Universidad Autónoma de Centro América (UACA)",
     degree: "Ingeniería en Sistemas",
     period: "2024 - Presente",
     status: "in-progress",

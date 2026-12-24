@@ -25,7 +25,7 @@ export const TechGridFallback: React.FC<TechGridFallbackProps> = ({
       >
         <FaExclamationTriangle className="text-yellow-400 text-2xl mx-auto mb-2" />
         <p className="text-yellow-200 text-sm">
-          Vista simplificada: WebGL no disponible en este navegador
+          Simplified view: WebGL is not available in this browser
         </p>
       </motion.div>
 
@@ -92,7 +92,7 @@ export const TechGridFallback: React.FC<TechGridFallbackProps> = ({
           className="mt-12 text-center"
         >
           <p className="text-gray-400 text-sm">
-            +{technologies.length - 9} tecnologías adicionales
+            +{technologies.length - 9} more technologies
           </p>
           <div className="flex justify-center gap-2 mt-2">
             {technologies.slice(9, 15).map((tech, index) => {
