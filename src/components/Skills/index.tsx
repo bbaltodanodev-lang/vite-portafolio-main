@@ -36,8 +36,8 @@ export default function Skills() {
         <h2 className="text-center pb-20 text-3xl lg:text-5xl xl:pt-10 font-bold bg-gradient-to-r from-purple-400 via-pink-400 to-blue-400 bg-clip-text text-transparent">
           {t.skillsTitle}
         </h2>
-        <div className="grid gap-20 lg:grid-cols-2 items-center">
-          <section className="grid">
+        <div className="grid grid-cols-1 gap-20 lg:grid-cols-2 items-center">
+          <section className="grid min-w-0 grid-cols-1">
             <div className="group relative bg-gradient-to-br from-purple-900/70 to-gray-900/80 backdrop-blur-md rounded-3xl p-8 border border-gray-600/40 hover:border-purple-400/60 transition-all duration-500 hover:scale-[1.02] hover:shadow-xl hover:shadow-purple-500/20 overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 ease-in-out"></div>
               <div className="relative text-pretty z-10 grid gap-6 rounded-lg my-auto">
@@ -55,7 +55,7 @@ export default function Skills() {
                     {t.skillsIntro[4]}
                   </strong>{" "}
                   {t.skillsIntro[5]}{" "}
-                  <strong className="whitespace-nowrap text-purple-300 font-semibold">
+                  <strong className="text-purple-300 font-semibold">
                     {t.skillsIntro[6]}
                   </strong>
                   . {t.skillsIntro[7]}{" "}

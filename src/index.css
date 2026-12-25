@@ -8,7 +8,7 @@ html, body {
 body{
   background-color: black;
   color:white; 
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 @layer base {
   .container {
