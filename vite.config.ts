@@ -16,7 +16,6 @@ export default defineConfig({
     // 1. Descargue chunks en paralelo
     // 2. Cachee librerías pesadas entre deploys
     rollupOptions: {
-      input: ["index.html", "es/index.html"],
       output: {
         manualChunks: {
           // Three.js ~600 KB — cargado solo cuando el cubo entra en viewport
