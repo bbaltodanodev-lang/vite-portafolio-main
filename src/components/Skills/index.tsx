@@ -48,7 +48,7 @@ export default function Skills() {
                   </span>{" "}
                   {t.skillsIntro[2]}{" "}
                   <strong className="text-purple-300 font-semibold">
-                    DevOps
+                    {language === "es" ? "Ingeniería de IA" : "AI Engineering"}
                   </strong>
                   {language === "es" ? ", " : ", "}{t.skillsIntro[3]}{" "}
                   <strong className="text-purple-300 font-semibold">

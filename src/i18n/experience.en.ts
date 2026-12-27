@@ -26,14 +26,14 @@ export const experienceEn = [
     ],
   },
   {
-    position: "Founder & Full Stack Developer", period: "2026 – Present",
+    position: "AI & Agentic Systems Engineer", period: "2026 – Present",
     responsibilities: [
-      "Founded Possible CR, a software company with its own products and development services for businesses.",
-      "Lead Possible Studio, building custom websites, business systems, POS, CRM and mobile apps.",
-      "Develop Possible Voice, a real-time voice chat app built with Flutter, NestJS and PostgreSQL.",
-      "Develop Possible Editor, a free video editor, and Possible Clips, an app that creates clips automatically.",
-      "Handle product definition, interface design, architecture, databases, testing and releases.",
-      "Design, build and optimize for search engines the website of each product.",
+      "Engineer AI solutions end to end: agent architecture, model integration, evaluation and production.",
+      "Orchestrate multi-agent workflows that plan, code, test and review software, with human approval.",
+      "Integrated on-device neural noise suppression (DeepFilterNet3) into a voice app.",
+      "Built a computer vision and audio pipeline that detects key plays and edits video clips automatically.",
+      "Trained classifiers that learn from user feedback, using Python, OpenCV and NumPy.",
+      "Earned OpenAI Academy's Build Agentic Systems badge with a 95% score.",
     ],
   },
 ] as const;
