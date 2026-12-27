@@ -9,7 +9,13 @@ export type Technology =
   | "Supabase"
   | "HTML"
   | "CSS"
-  | "JavaScript";
+  | "JavaScript"
+  | "Flutter"
+  | "NestJS"
+  | "Rust"
+  | "Python"
+  | "FFmpeg"
+  | "Electron";
 
 export interface Project {
   id: string;
@@ -22,6 +28,66 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    id: "possible-cr",
+    name: "Possible CR",
+    url: "https://possible-cr.vercel.app/",
+    image: "/projects/possible-cr.jpg",
+    category: { es: "Empresa de software", en: "Software company" },
+    description: {
+      es: "Sitio web de Possible CR, la empresa de software que reúne Possible Studio, Possible Voice, Possible Editor y Possible Clips. Presenta el ecosistema, la forma de trabajo y el contacto, con una portada 3D interactiva.",
+      en: "The website of Possible CR, the software company behind Possible Studio, Possible Voice, Possible Editor and Possible Clips. It presents the ecosystem, the way we work and contact details, with an interactive 3D home page.",
+    },
+    technologies: ["HTML", "CSS", "JavaScript"],
+  },
+  {
+    id: "possible-studio",
+    name: "Possible Studio",
+    url: "https://possible-studio.vercel.app/",
+    image: "/projects/possible-studio.jpg",
+    category: { es: "Agencia de desarrollo", en: "Software development studio" },
+    description: {
+      es: "Estudio de desarrollo que crea páginas web, sistemas administrativos, POS, CRM, automatización de WhatsApp y apps móviles para negocios. El sitio incluye precios de referencia y formulario de cotización.",
+      en: "A development studio that builds websites, business systems, POS, CRM, WhatsApp automation and mobile apps for businesses. The site includes reference prices and a quote form.",
+    },
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+  },
+  {
+    id: "possible-voice",
+    name: "Possible Voice",
+    url: "https://possiblevoice-app.vercel.app/en",
+    image: "/projects/possible-voice.jpg",
+    category: { es: "App de voz en tiempo real", en: "Real-time voice app" },
+    description: {
+      es: "App gratuita de voz para hablar con amigos mientras juegan. Incluye salas de voz en tiempo real, invitaciones, controles de audio y música para escuchar juntos, con su propia API y base de datos.",
+      en: "A free voice chat app for talking with friends while playing. It includes real-time voice rooms, invitations, audio controls and music to listen to together, backed by its own API and database.",
+    },
+    technologies: ["Flutter", "NestJS", "TypeScript", "PostgreSQL"],
+  },
+  {
+    id: "possible-editor",
+    name: "Possible Editor",
+    url: "https://possibleeditor-app.vercel.app/",
+    image: "/projects/possible-editor.jpg",
+    category: { es: "Editor de video", en: "Video editor" },
+    description: {
+      es: "Editor de video gratuito, sin marca de agua y sin cuenta. Ofrece subtítulos automáticos, eliminación de fondo, filtros, herramientas de audio y exportación hasta 4K a 120 fps.",
+      en: "A free video editor with no watermark and no account required. It offers automatic captions, background removal, filters, audio tools and export up to 4K at 120 fps.",
+    },
+    technologies: ["Rust", "FFmpeg"],
+  },
+  {
+    id: "possible-clips",
+    name: "Possible Clips",
+    url: "https://possibleclips-app.vercel.app/",
+    image: "/projects/possible-clips.jpg",
+    category: { es: "Automatización de video", en: "Video automation" },
+    description: {
+      es: "Programa de Windows que analiza transmisiones de PUBG Mobile, encuentra las bajas del jugador, corta cada clip sin perder calidad y arma los videos cortos y los resúmenes de forma automática.",
+      en: "A Windows app that analyzes PUBG Mobile live streams, finds the player's kills, cuts each clip without losing quality and automatically builds Shorts and highlight videos.",
+    },
+    technologies: ["Python", "FFmpeg", "React", "Electron"],
+  },
   {
     id: "connectup",
     name: "ConnectUp",

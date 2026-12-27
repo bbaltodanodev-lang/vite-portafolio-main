@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { DiReact } from "react-icons/di";
 import { FaGolang } from "react-icons/fa6";
 import { FiExternalLink as IconExternalLink } from "react-icons/fi";
-import { SiCss3, SiHtml5, SiJavascript, SiNextdotjs, SiPostgresql, SiSupabase, SiTailwindcss, SiTypescript, SiVite } from "react-icons/si";
+import { SiCss3, SiElectron, SiFfmpeg, SiFlutter, SiHtml5, SiJavascript, SiNestjs, SiNextdotjs, SiPostgresql, SiPython, SiRust, SiSupabase, SiTailwindcss, SiTypescript, SiVite } from "react-icons/si";
 import type { IconType } from "react-icons";
 import { ImageViewer } from "./ImageViewer";
 import { useLanguage } from "../../i18n/LanguageContext";
@@ -27,6 +27,12 @@ const technologyIcons: Record<Technology, IconType> = {
   HTML: SiHtml5,
   CSS: SiCss3,
   JavaScript: SiJavascript,
+  Flutter: SiFlutter,
+  NestJS: SiNestjs,
+  Rust: SiRust,
+  Python: SiPython,
+  FFmpeg: SiFfmpeg,
+  Electron: SiElectron,
 };
 
 const ProjectCard = (props: ProjectCardProps) => {
