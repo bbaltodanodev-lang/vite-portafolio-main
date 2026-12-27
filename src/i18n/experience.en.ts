@@ -29,11 +29,11 @@ export const experienceEn = [
     position: "AI & Agentic Systems Engineer", period: "2026 – Present",
     responsibilities: [
       "Engineer AI solutions end to end: agent architecture, model integration, evaluation and production.",
-      "Orchestrate multi-agent workflows that plan, code, test and review software, with human approval.",
+      "Orchestrate multi-agent workflows with Claude and OpenAI models to plan, code, test and review.",
       "Integrated on-device neural noise suppression (DeepFilterNet3) into a voice app.",
       "Built a computer vision and audio pipeline that detects key plays and edits video clips automatically.",
       "Trained classifiers that learn from user feedback, using Python, OpenCV and NumPy.",
-      "Earned OpenAI Academy's Build Agentic Systems badge with a 95% score.",
+      "Certified by OpenAI in agentic systems (95% score) and by Anthropic in Claude Code.",
     ],
   },
 ] as const;

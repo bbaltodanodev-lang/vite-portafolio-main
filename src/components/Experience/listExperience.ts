@@ -38,11 +38,11 @@ export const list = [
     className: "col-span-1 md:col-span-6 lg:col-span-4 row-span-1",
     responsabilities: [
       "Ingeniería de soluciones de IA de principio a fin: agentes, integración de modelos, evaluación y producción.",
-      "Orquestación de flujos multiagente que planean, programan, prueban y revisan software, con aprobación humana.",
+      "Orquestación de flujos multiagente con modelos de Claude y OpenAI para planear, programar, probar y revisar.",
       "Integración de la red neuronal DeepFilterNet3 para limpiar ruido en una app de voz en tiempo real.",
       "Desarrollo de un sistema de visión por computadora y audio que detecta jugadas y edita clips solo.",
       "Entrenamiento de clasificadores que aprenden de las correcciones del usuario, con Python, OpenCV y NumPy.",
-      "Insignia Build Agentic Systems de OpenAI Academy, con 95 % en la evaluación.",
+      "Certificado por OpenAI en sistemas agénticos (95 %) y por Anthropic en Claude Code.",
     ],
   },
 ];
