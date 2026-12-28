@@ -137,7 +137,6 @@ export const projects: Project[] = [
   {
     id: "dmona",
     name: "D'Mona Cafetería",
-    url: "https://cafeteria-dmona.vercel.app/",
     image: "/projects/proyecto-07.jpg",
     category: { es: "Landing page", en: "Landing page" },
     description: {
@@ -149,7 +148,6 @@ export const projects: Project[] = [
   {
     id: "gohan-onigiri",
     name: "Gohan Onigiri",
-    url: "https://gohan-cr.vercel.app/",
     image: "/projects/gohan-onigiri.png",
     category: { es: "Landing page", en: "Landing page" },
     description: {
